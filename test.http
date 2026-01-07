@@ -1,0 +1,25 @@
+POST http://localhost:4004/odata/v4/employee/Employees(
+  ID=378f380a-978a-4e17-b552-acf062ba4a33,
+  IsActiveEntity=false
+)/draftActivate
+Content-Type: application/json
+
+
+{  "name": "Sadhiq",
+  "email": "sadhiqtest@gmail.com",
+  "department": "IT",
+  "salary": 31000.00,
+  "mobileNumber": "65747849",
+  
+  "address": {
+    "HNo": "36-140",
+    "StreetName": "Devamma Basthi",
+    "LandMark": "Opposite School",
+    "City": "Hyderabad",
+    "District": "Medchal",
+    "PinCode": "500037"
+  
+  }
+}
+
+
